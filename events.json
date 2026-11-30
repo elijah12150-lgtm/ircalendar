@@ -1,0 +1,35 @@
+{
+ "meta": {
+  "title": "IR 일정",
+  "channels": [
+   "(주)광원 Event"
+  ],
+  "checked_at": "2026-12-12T21:11:39+00:00",
+  "today": "2026-12-13",
+  "public_url": "https://elijah12150-lgtm.github.io/ircalendar/",
+  "collection": {
+   "collected_ok_at": "2026-12-12T21:11:39.674602+00:00",
+   "collecting": true,
+   "collect_error": null,
+   "latest_post_at": "2026-12-04T08:43:00+00:00"
+  },
+  "types": [
+   "NDR",
+   "Corporate Day",
+   "그룹 컨콜",
+   "기업설명회",
+   "세미나",
+   "탐방",
+   "기타"
+  ],
+  "version": 1,
+  "stats": {
+   "units_ok": 55,
+   "units_not_event": 0,
+   "units_failed": 0,
+   "units_pending": 0,
+   "units_older": 100
+  }
+ },
+ "events": []
+}
