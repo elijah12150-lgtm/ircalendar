@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "title": "IR 일정",
+  "channels": [
+   "(주)광원 Event"
+  ],
+  "checked_at": "2027-01-02T20:07:34+00:00",
+  "today": "2027-01-03",
+  "public_url": "https://elijah12150-lgtm.github.io/ircalendar/",
+  "collection": {
+   "collected_ok_at": "2027-01-02T20:07:33.931881+00:00",
+   "collecting": true,
+   "collect_error": null,
+   "latest_post_at": "2027-01-01T02:37:11+00:00"
+  },
+  "types": [
+   "NDR",
+   "Corporate Day",
+   "그룹 컨콜",
+   "기업설명회",
+   "세미나",
+   "탐방",
+   "기타"
+  ],
+  "version": 1,
+  "stats": {
+   "units_ok": 60,
+   "units_not_event": 0,
+   "units_failed": 0,
+   "units_pending": 0,
+   "units_older": 100
+  }
+ },
+ "events": [
+  {
+   "id": "c2e61e98ec31",
+   "date": "2027-01-11",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "큐라클"
+   ],
+   "event_type": "Corporate Day",
+   "title": "아리스×지엘리서치 공동 콥데이 - 큐라클(365270)",
+   "host": "아리스 / 지엘리서치",
+   "location": "여의도호성빌딩 신관 9층",
+   "format": "offline",
+   "registration": "구글 폼 신청 (복수 기업 신청 가능, 확정 여부 및 상세 장소는 개별 안내)",
+   "audience": "애널리스트, 펀드매니저, 기자 등 업계 관계자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/184",
+     "posted_at": "2027-01-01T02:37:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d62f1807ec6",
+   "date": "2027-01-25",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "메쎄이상"
+   ],
+   "event_type": "Corporate Day",
+   "title": "아리스×지엘리서치 공동 콥데이 - 메쎄이상(408920)",
+   "host": "아리스 / 지엘리서치",
+   "location": "여의도호성빌딩 신관 9층",
+   "format": "offline",
+   "registration": "구글 폼 신청 (복수 기업 신청 가능, 확정 여부 및 상세 장소는 개별 안내)",
+   "audience": "애널리스트, 펀드매니저, 기자 등 업계 관계자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/184",
+     "posted_at": "2027-01-01T02:37:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "21496d657638",
+   "date": "2027-02-15",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "아이지넷"
+   ],
+   "event_type": "Corporate Day",
+   "title": "아리스×지엘리서치 공동 콥데이 - 아이지넷(462980)",
+   "host": "아리스 / 지엘리서치",
+   "location": "여의도호성빌딩 신관 9층",
+   "format": "offline",
+   "registration": "구글 폼 신청 (복수 기업 신청 가능, 확정 여부 및 상세 장소는 개별 안내)",
+   "audience": "애널리스트, 펀드매니저, 기자 등 업계 관계자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/184",
+     "posted_at": "2027-01-01T02:37:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "41b69b6dc3d8",
+   "date": "2027-02-22",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "갤럭시아머니트리"
+   ],
+   "event_type": "Corporate Day",
+   "title": "아리스×지엘리서치 공동 콥데이 - 갤럭시아머니트리(094480)",
+   "host": "아리스 / 지엘리서치",
+   "location": "여의도호성빌딩 신관 9층",
+   "format": "offline",
+   "registration": "구글 폼 신청 (복수 기업 신청 가능, 확정 여부 및 상세 장소는 개별 안내)",
+   "audience": "애널리스트, 펀드매니저, 기자 등 업계 관계자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/184",
+     "posted_at": "2027-01-01T02:37:11+00:00"
+    }
+   ]
+  }
+ ]
+}

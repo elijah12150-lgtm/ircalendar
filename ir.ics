@@ -1,0 +1,1788 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//InvestmentTerminal//IR Calendar//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:IR 일정
+X-WR-TIMEZONE:Asia/Seoul
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Seoul
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0900
+TZOFFSETTO:+0900
+TZNAME:KST
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6253dd1009fe@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261204T100000
+DTEND;TZID=Asia/Seoul:20261204T110000
+SUMMARY:[Corporate Day] 솔브레인 · 2026 Semiconductor Corporate Day DA
+ Y3 (소재 및 팹리스)
+LOCATION:금융투자교육원 501호
+DESCRIPTION:주관: BNK투자증권\n원문: https://t.me/c/2576230718/176\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=6253dd1009fe\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0def2424c52@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261204T130000
+DTEND;TZID=Asia/Seoul:20261204T140000
+SUMMARY:[Corporate Day] 에이디테크놀로지 · 2026 Semiconductor Corp
+ orate Day DAY3 (소재 및 팹리스)
+LOCATION:금융투자교육원 501호
+DESCRIPTION:주관: BNK투자증권\n원문: https://t.me/c/2576230718/176\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=e0def2424c52\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d05066b6c28@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261204T143000
+DTEND;TZID=Asia/Seoul:20261204T153000
+SUMMARY:[Corporate Day] 에이직랜드 · 2026 Semiconductor Corporate Day
+  DAY3 (소재 및 팹리스)
+LOCATION:금융투자교육원 501호
+DESCRIPTION:주관: BNK투자증권\n원문: https://t.me/c/2576230718/176\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=5d05066b6c28\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3741268a29c8@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261204T150000
+DTEND;TZID=Asia/Seoul:20261204T160000
+SUMMARY:[Corporate Day] 코난테크놀로지 · KB 스몰캡 Corporate Day
+  - 코난테크놀로지
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=3741268a29c8\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76c998868a0a@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261204T160000
+DTEND;TZID=Asia/Seoul:20261204T170000
+SUMMARY:[Corporate Day] 에이팩트 · KB 스몰캡 Corporate Day - 에이
+ 팩트
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=76c998868a0a\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a4d71c4f60c@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T093000
+DTEND;TZID=Asia/Seoul:20261207T103000
+SUMMARY:[Corporate Day] POSCO홀딩스 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=1a4d71c4f60c\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:501535ad5d4b@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T093000
+DTEND;TZID=Asia/Seoul:20261207T103000
+SUMMARY:[Corporate Day] SK오션플랜트 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=501535ad5d4b\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e112e4d2bb7@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T093000
+DTEND;TZID=Asia/Seoul:20261207T103000
+SUMMARY:[Corporate Day] 한화시스템 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=7e112e4d2bb7\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12dd0e0d2b61@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T103000
+DTEND;TZID=Asia/Seoul:20261207T113000
+SUMMARY:[Corporate Day] 아로마티카 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=12dd0e0d2b61\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4e3c1dc968c4@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T103000
+DTEND;TZID=Asia/Seoul:20261207T113000
+SUMMARY:[Corporate Day] 오로스테크놀로지 · 유진 온라인 Corpor
+ ate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=4e3c1dc968c4\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10f056d45ff9@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T103000
+DTEND;TZID=Asia/Seoul:20261207T113000
+SUMMARY:[Corporate Day] 저스템 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=10f056d45ff9\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbdb13ad0e4b@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T133000
+DTEND;TZID=Asia/Seoul:20261207T143000
+SUMMARY:[Corporate Day] 대봉엘에스\, 피엔케이피부임상연구센
+ 타 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=dbdb13ad0e4b\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c67e8969fc@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T133000
+DTEND;TZID=Asia/Seoul:20261207T143000
+SUMMARY:[Corporate Day] 우림피티에스 · 유진 온라인 Corporate Da
+ y
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=d1c67e8969fc\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3238afaa2db3@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T140000
+DTEND;TZID=Asia/Seoul:20261207T150000
+SUMMARY:[Corporate Day] 제일기획 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=3238afaa2db3\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33324677c56d@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T150000
+DTEND;TZID=Asia/Seoul:20261207T160000
+SUMMARY:[Corporate Day] DYP · KB 스몰캡 Corporate Day - DYP
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=33324677c56d\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4dade4520f83@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T150000
+DTEND;TZID=Asia/Seoul:20261207T160000
+SUMMARY:[Corporate Day] 코웨이 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=4dade4520f83\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48990219a6da@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T160000
+DTEND;TZID=Asia/Seoul:20261207T170000
+SUMMARY:[Corporate Day] SK · 한화 4Q26 Corporate Day
+LOCATION:한화투자증권 본사
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=48990219a6da\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:229c1f6f45f5@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261207T160000
+DTEND;TZID=Asia/Seoul:20261207T170000
+SUMMARY:[Corporate Day] 나노 · KB 스몰캡 Corporate Day - 나노
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=229c1f6f45f5\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1023db59eb6@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T090000
+DTEND;TZID=Asia/Seoul:20261208T100000
+SUMMARY:[Corporate Day] 스피어 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 스피어
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=b1023db59eb6\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1b70241299a@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T090000
+DTEND;TZID=Asia/Seoul:20261208T100000
+SUMMARY:[Corporate Day] 이노스페이스 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 이노스페이스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=d1b70241299a\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a98eca048a2@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T090000
+DTEND;TZID=Asia/Seoul:20261208T100000
+SUMMARY:[Corporate Day] 제이브이엠 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 제이브이엠
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=2a98eca048a2\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:400fbcd6a326@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T090000
+DTEND;TZID=Asia/Seoul:20261208T100000
+SUMMARY:[Corporate Day] 지투지바이오 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 지투지바이오
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=400fbcd6a326\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ca97cc80a77@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T090000
+DTEND;TZID=Asia/Seoul:20261208T100000
+SUMMARY:[Corporate Day] 한라캐스트 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 한라캐스트
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=3ca97cc80a77\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15373d15d936@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T093000
+DTEND;TZID=Asia/Seoul:20261208T103000
+SUMMARY:[Corporate Day] DB손해보험 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=15373d15d936\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a88a7332d162@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T093000
+DTEND;TZID=Asia/Seoul:20261208T103000
+SUMMARY:[Corporate Day] 세아제강\, 세아제강지주 · 유진 온라
+ 인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=a88a7332d162\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:147e2cf322b1@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T093000
+DTEND;TZID=Asia/Seoul:20261208T103000
+SUMMARY:[Corporate Day] 현대건설 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=147e2cf322b1\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a73ad80bc99@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T100000
+DTEND;TZID=Asia/Seoul:20261208T110000
+SUMMARY:[Corporate Day] 선익시스템 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 선익시스템
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=1a73ad80bc99\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1de196345894@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T100000
+DTEND;TZID=Asia/Seoul:20261208T110000
+SUMMARY:[Corporate Day] 알테오젠 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - 알테오젠
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=1de196345894\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17c3f2957c98@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T100000
+DTEND;TZID=Asia/Seoul:20261208T110000
+SUMMARY:[Corporate Day] 원익홀딩스 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 원익홀딩스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=17c3f2957c98\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d945437ee0e3@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T100000
+DTEND;TZID=Asia/Seoul:20261208T110000
+SUMMARY:[Corporate Day] 코나아이 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - 코나아이
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=d945437ee0e3\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2299a452a712@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T100000
+DTEND;TZID=Asia/Seoul:20261208T110000
+SUMMARY:[Corporate Day] 휴젤 · 제2회 IBK금융그룹 KOSDAQ 붐업 데
+ 이 - 휴젤
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=2299a452a712\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0bd07fc59167@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T103000
+DTEND;TZID=Asia/Seoul:20261208T113000
+SUMMARY:[Corporate Day] KB금융 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=0bd07fc59167\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e5ca9a30bdc8@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T103000
+DTEND;TZID=Asia/Seoul:20261208T113000
+SUMMARY:[Corporate Day] 전진건설로봇 · 유진 온라인 Corporate Da
+ y
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=e5ca9a30bdc8\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a31bf891ec0f@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T103000
+DTEND;TZID=Asia/Seoul:20261208T113000
+SUMMARY:[Corporate Day] 파크시스템즈 · 유진 온라인 Corporate Da
+ y
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=a31bf891ec0f\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f952b7b2594c@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T130000
+DTEND;TZID=Asia/Seoul:20261208T140000
+SUMMARY:[Corporate Day] GC지놈 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - GC지놈
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=f952b7b2594c\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bd67ebdb3593@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T130000
+DTEND;TZID=Asia/Seoul:20261208T140000
+SUMMARY:[Corporate Day] 넥스트바이오메디컬 · 제2회 IBK금융그
+ 룹 KOSDAQ 붐업 데이 - 넥스트바이오메디컬
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=bd67ebdb3593\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb3574bd8d7d@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T130000
+DTEND;TZID=Asia/Seoul:20261208T140000
+SUMMARY:[Corporate Day] 로보티즈 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - 로보티즈
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=bb3574bd8d7d\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:003d110c3125@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T130000
+DTEND;TZID=Asia/Seoul:20261208T140000
+SUMMARY:[Corporate Day] 이오테크닉스 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 이오테크닉스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=003d110c3125\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3824171cdd4e@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T130000
+DTEND;TZID=Asia/Seoul:20261208T140000
+SUMMARY:[Corporate Day] 피엔티 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 피엔티
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=3824171cdd4e\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fc8f8a0f03d@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T133000
+DTEND;TZID=Asia/Seoul:20261208T143000
+SUMMARY:[Corporate Day] 성호전자 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=6fc8f8a0f03d\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:17bba90b8ced@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T133000
+DTEND;TZID=Asia/Seoul:20261208T143000
+SUMMARY:[Corporate Day] 코스맥스 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=17bba90b8ced\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eacdb6272479@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T140000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:[Corporate Day] LG씨엔에스 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=eacdb6272479\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:311ea830d5e1@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T140000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:[Corporate Day] 덕산하이메탈 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 덕산하이메탈
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=311ea830d5e1\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42595e0544bf@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T140000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:[그룹 컨콜] 링네트 · 링네트 Conference CALL
+DESCRIPTION:주관: Y street Company\n신청: 게시물 '신청하기' 링
+ 크\, 신청기간 2026.12.4(금)~12.6(일)\, 조기마감 가능\n원문:
+  https://t.me/c/2576230718/177\nIR 일정: https://elijah12150-lgtm.github
+ .io/ircalendar/#e=42595e0544bf\n자동 추출 일정입니다. 참석 전 
+ 원문이나 주관사에 시간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efd710575ca6@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T140000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:[Corporate Day] 미코 · 제2회 IBK금융그룹 KOSDAQ 붐업 데
+ 이 - 미코
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=efd710575ca6\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0c1405a155ba@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T140000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:[Corporate Day] 클래시스 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - 클래시스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=0c1405a155ba\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72aeb1632930@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T140000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:[Corporate Day] 태웅 · 제2회 IBK금융그룹 KOSDAQ 붐업 데
+ 이 - 태웅
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=72aeb1632930\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64a599733e5a@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T140000
+DTEND;TZID=Asia/Seoul:20261208T150000
+SUMMARY:[Corporate Day] 티엘비 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 티엘비
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=64a599733e5a\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d953d6b2392a@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T150000
+DTEND;TZID=Asia/Seoul:20261208T160000
+SUMMARY:[Corporate Day] KH바텍 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - KH바텍
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=d953d6b2392a\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:834d14fa11eb@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T150000
+DTEND;TZID=Asia/Seoul:20261208T160000
+SUMMARY:[Corporate Day] 강원랜드 · 한화 4Q26 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=834d14fa11eb\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f8a9f92d165@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T150000
+DTEND;TZID=Asia/Seoul:20261208T160000
+SUMMARY:[Corporate Day] 네오셈 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 네오셈
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=7f8a9f92d165\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ce470ea20bb@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T150000
+DTEND;TZID=Asia/Seoul:20261208T160000
+SUMMARY:[Corporate Day] 셀트리온제약 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 셀트리온제약
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=1ce470ea20bb\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ac2cb711605a@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T150000
+DTEND;TZID=Asia/Seoul:20261208T160000
+SUMMARY:[Corporate Day] 씨젠 · 제2회 IBK금융그룹 KOSDAQ 붐업 데
+ 이 - 씨젠
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=ac2cb711605a\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf9f455de91@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T150000
+DTEND;TZID=Asia/Seoul:20261208T160000
+SUMMARY:[Corporate Day] 엘앤씨바이오 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 엘앤씨바이오
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=7bf9f455de91\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cad176217ebe@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T150000
+DTEND;TZID=Asia/Seoul:20261208T160000
+SUMMARY:[Corporate Day] 피엔케이피부임상연구센터 · KB 스몰
+ 캡 Corporate Day - 피엔케이피부임상연구센터
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=cad176217ebe\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c58da61028cb@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T160000
+DTEND;TZID=Asia/Seoul:20261208T170000
+SUMMARY:[Corporate Day] GC메디아이 · KB 스몰캡 Corporate Day - GC
+ 메디아이
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=c58da61028cb\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6fb2f255e35@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261208T160000
+DTEND;TZID=Asia/Seoul:20261208T170000
+SUMMARY:[Corporate Day] 세아베스틸지주 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=d6fb2f255e35\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74fe29f4e3c6@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T090000
+DTEND;TZID=Asia/Seoul:20261209T100000
+SUMMARY:[Corporate Day] 대양전기공업 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 대양전기공업
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=74fe29f4e3c6\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:540f7a1aefb0@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T090000
+DTEND;TZID=Asia/Seoul:20261209T100000
+SUMMARY:[Corporate Day] 에스비비테크 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 에스비비테크
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=540f7a1aefb0\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e01406b5f8d2@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T090000
+DTEND;TZID=Asia/Seoul:20261209T100000
+SUMMARY:[Corporate Day] 올릭스 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 올릭스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=e01406b5f8d2\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0935a65479be@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T090000
+DTEND;TZID=Asia/Seoul:20261209T100000
+SUMMARY:[Corporate Day] 케이엔제이 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 케이엔제이
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=0935a65479be\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bee21db6c698@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T090000
+DTEND;TZID=Asia/Seoul:20261209T100000
+SUMMARY:[Corporate Day] 티앤엘 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 티앤엘
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=bee21db6c698\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42e08b1d55a7@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T093000
+DTEND;TZID=Asia/Seoul:20261209T103000
+SUMMARY:[Corporate Day] GS건설 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=42e08b1d55a7\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:64f9aa4fdae7@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T093000
+DTEND;TZID=Asia/Seoul:20261209T103000
+SUMMARY:[Corporate Day] LG씨엔에스 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=64f9aa4fdae7\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8b26816015ab@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T093000
+DTEND;TZID=Asia/Seoul:20261209T103000
+SUMMARY:[Corporate Day] 현대제철 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=8b26816015ab\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e41870a0ac9d@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T100000
+DTEND;TZID=Asia/Seoul:20261209T110000
+SUMMARY:[Corporate Day] ISC · 제2회 IBK금융그룹 KOSDAQ 붐업 데이
+  - ISC
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=e41870a0ac9d\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c61f0f860273@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T100000
+DTEND;TZID=Asia/Seoul:20261209T110000
+SUMMARY:[Corporate Day] NHN KCP · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - NHN KCP
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=c61f0f860273\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b01740eb63c2@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T100000
+DTEND;TZID=Asia/Seoul:20261209T110000
+SUMMARY:[Corporate Day] 네패스 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 네패스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=b01740eb63c2\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:722ae9063f7f@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T100000
+DTEND;TZID=Asia/Seoul:20261209T110000
+SUMMARY:[Corporate Day] 바이오다인 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 바이오다인
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=722ae9063f7f\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:248996885c51@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T100000
+DTEND;TZID=Asia/Seoul:20261209T110000
+SUMMARY:[Corporate Day] 온코닉테라퓨틱스 · 제2회 IBK금융그룹
+  KOSDAQ 붐업 데이 - 온코닉테라퓨틱스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=248996885c51\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd654454409@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T103000
+DTEND;TZID=Asia/Seoul:20261209T113000
+SUMMARY:[Corporate Day] NHN · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=6fd654454409\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:48c2296399ac@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T103000
+DTEND;TZID=Asia/Seoul:20261209T113000
+SUMMARY:[Corporate Day] 포스코퓨처엠 · 유진 온라인 Corporate Da
+ y
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=48c2296399ac\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a850dc090f84@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T103000
+DTEND;TZID=Asia/Seoul:20261209T113000
+SUMMARY:[Corporate Day] 현대오토에버 · 유진 온라인 Corporate Da
+ y
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=a850dc090f84\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be3f0670a840@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T130000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[Corporate Day] 다원넥스뷰 · 다원넥스뷰 Corporate Day (
+ 프로브카드 밸류체인 Corporate Day 2탄)
+LOCATION:Two IFC 303호
+DESCRIPTION:주관: 메리츠증권\n신청: 메리츠증권 법인영업
+ 부를 통해 연락\n원문: https://t.me/c/2576230718/172 https://t.me/c
+ /2576230718/167\nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/
+ #e=be3f0670a840\n자동 추출 일정입니다. 참석 전 원문이나 
+ 주관사에 시간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:30308672d4bf@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T130000
+DTEND;TZID=Asia/Seoul:20261209T140000
+SUMMARY:[Corporate Day] 리브스메드 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 리브스메드
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=30308672d4bf\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ed6f3c70bcc@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T130000
+DTEND;TZID=Asia/Seoul:20261209T140000
+SUMMARY:[Corporate Day] 씨엠티엑스 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 씨엠티엑스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=1ed6f3c70bcc\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:12f67e2a006f@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T130000
+DTEND;TZID=Asia/Seoul:20261209T140000
+SUMMARY:[Corporate Day] 에스피지 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - 에스피지
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=12f67e2a006f\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:726c21fb91a4@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T130000
+DTEND;TZID=Asia/Seoul:20261209T140000
+SUMMARY:[Corporate Day] 에임드바이오 · 제2회 IBK금융그룹 KOSDA
+ Q 붐업 데이 - 에임드바이오
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=726c21fb91a4\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beb0af71df99@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T130000
+DTEND;TZID=Asia/Seoul:20261209T140000
+SUMMARY:[Corporate Day] 테스 · 제2회 IBK금융그룹 KOSDAQ 붐업 데
+ 이 - 테스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=beb0af71df99\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2cd3c57450aa@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T133000
+DTEND;TZID=Asia/Seoul:20261209T143000
+SUMMARY:[Corporate Day] CJ ENM · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=2cd3c57450aa\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3af6dc72a980@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T133000
+DTEND;TZID=Asia/Seoul:20261209T143000
+SUMMARY:[Corporate Day] 클래시스 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=3af6dc72a980\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45f7f3d60565@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T140000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[Corporate Day] HK이노엔 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - HK이노엔
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=45f7f3d60565\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b5eca148f354@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T140000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[그룹 컨콜] 갤럭시아머니트리 · 갤럭시아머니트
+ 리 Conference CALL
+DESCRIPTION:신청: 게시글의 '신청하기' 링크\, 신청기간 2026.
+ 12.4(금)~12.6(일)\, 조기마감 가능\n원문: https://t.me/c/25762307
+ 18/178\nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=b5eca1
+ 48f354\n자동 추출 일정입니다. 참석 전 원문이나 주관사
+ 에 시간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bb3bd55916b4@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T140000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[Corporate Day] 고영 · 제2회 IBK금융그룹 KOSDAQ 붐업 데
+ 이 - 고영
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=bb3bd55916b4\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b8eb46da621@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T140000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[Corporate Day] 도우인시스 · 제2회 IBK금융그룹 KOSDAQ 
+ 붐업 데이 - 도우인시스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=7b8eb46da621\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a271031ebb77@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T140000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[Corporate Day] 에스티팜 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - 에스티팜
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=a271031ebb77\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce9c9e3b60cd@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T140000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[Corporate Day] 큐렉소 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 큐렉소
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=ce9c9e3b60cd\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51c44f45f46d@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T140000
+DTEND;TZID=Asia/Seoul:20261209T150000
+SUMMARY:[Corporate Day] 현대백화점 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=51c44f45f46d\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51407cafe834@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T150000
+DTEND;TZID=Asia/Seoul:20261209T160000
+SUMMARY:[Corporate Day] AP시스템 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - AP시스템
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=51407cafe834\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e09164dde940@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T150000
+DTEND;TZID=Asia/Seoul:20261209T160000
+SUMMARY:[Corporate Day] SFA · 제2회 IBK금융그룹 KOSDAQ 붐업 데이
+  - SFA
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=e09164dde940\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dace283033ea@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T150000
+DTEND;TZID=Asia/Seoul:20261209T160000
+SUMMARY:[Corporate Day] 대봉엘에스 · KB 스몰캡 Corporate Day - 대
+ 봉엘에스
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=dace283033ea\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e59245ee466e@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T150000
+DTEND;TZID=Asia/Seoul:20261209T160000
+SUMMARY:[Corporate Day] 삼성E&A · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=e59245ee466e\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d7ee1adbbfef@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T150000
+DTEND;TZID=Asia/Seoul:20261209T160000
+SUMMARY:[Corporate Day] 아이센스 · 제2회 IBK금융그룹 KOSDAQ 붐
+ 업 데이 - 아이센스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=d7ee1adbbfef\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b010a7911c7f@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T150000
+DTEND;TZID=Asia/Seoul:20261209T160000
+SUMMARY:[Corporate Day] 월덱스 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 월덱스
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=b010a7911c7f\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:89bbe46eede2@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T150000
+DTEND;TZID=Asia/Seoul:20261209T160000
+SUMMARY:[Corporate Day] 인바디 · 제2회 IBK금융그룹 KOSDAQ 붐업 
+ 데이 - 인바디
+LOCATION:여의도 금융투자교육원 (7F\, 9F)
+DESCRIPTION:주관: IBK투자증권\n원문: https://t.me/c/2576230718/168\
+ nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=89bbe46eede2\
+ n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9714772fe734@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T160000
+DTEND;TZID=Asia/Seoul:20261209T170000
+SUMMARY:[Corporate Day] 바이오비쥬 · KB 스몰캡 Corporate Day - 바
+ 이오비쥬
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=9714772fe734\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fa78cf5e415@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261209T160000
+DTEND;TZID=Asia/Seoul:20261209T170000
+SUMMARY:[Corporate Day] 삼양식품 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=9fa78cf5e415\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e59e651d0f1b@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T093000
+DTEND;TZID=Asia/Seoul:20261210T103000
+SUMMARY:[Corporate Day] 고영 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=e59e651d0f1b\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:211f0798a99d@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T093000
+DTEND;TZID=Asia/Seoul:20261210T103000
+SUMMARY:[Corporate Day] 롯데지주 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=211f0798a99d\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fbcdc94cc601@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T093000
+DTEND;TZID=Asia/Seoul:20261210T103000
+SUMMARY:[Corporate Day] 한컴 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 1부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=fbcdc94cc601\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41c1a0a7702c@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T103000
+DTEND;TZID=Asia/Seoul:20261210T113000
+SUMMARY:[Corporate Day] SK텔레콤 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=41c1a0a7702c\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be9e87e90d71@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T103000
+DTEND;TZID=Asia/Seoul:20261210T113000
+SUMMARY:[Corporate Day] 로보티즈 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=be9e87e90d71\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5c78f6c6ab8@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T103000
+DTEND;TZID=Asia/Seoul:20261210T113000
+SUMMARY:[Corporate Day] 현대위아 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 2부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=d5c78f6c6ab8\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d76c218f3578@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T133000
+DTEND;TZID=Asia/Seoul:20261210T143000
+SUMMARY:[Corporate Day] 금양그린파워 · 유진 온라인 Corporate Da
+ y
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 A\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=d76c218f3578\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1dbd8fcda3e2@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T133000
+DTEND;TZID=Asia/Seoul:20261210T143000
+SUMMARY:[Corporate Day] 루닛 · 유진 온라인 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 유진투자증권\n시간: 3부 B\n신청: 유진투
+ 자증권 법인영업팀 또는 리서치센터 문의(사전 예약)\n
+ 대상: 투자자\n원문: https://t.me/c/2576230718/173\nIR 일정: https
+ ://elijah12150-lgtm.github.io/ircalendar/#e=1dbd8fcda3e2\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e38bb3d54f@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T140000
+DTEND;TZID=Asia/Seoul:20261210T150000
+SUMMARY:[Corporate Day] SK오션플랜트 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=c0e38bb3d54f\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f38d56fa931c@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T140000
+DTEND;TZID=Asia/Seoul:20261210T150000
+SUMMARY:[그룹 컨콜] 한국자산신탁 · 한국자산신탁 Conference
+  CALL
+DESCRIPTION:신청: 게시물의 '신청하기' 링크 (신청기간 2026.1
+ 2.4~12.6\, 조기마감 가능)\n원문: https://t.me/c/2576230718/179\nIR
+  일정: https://elijah12150-lgtm.github.io/ircalendar/#e=f38d56fa931c\n
+ 자동 추출 일정입니다. 참석 전 원문이나 주관사에 시간
+ ·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05778d32bd99@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T150000
+DTEND;TZID=Asia/Seoul:20261210T160000
+SUMMARY:[Corporate Day] 엠엑스온 · KB 스몰캡 Corporate Day - 엠엑
+ 스온
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=05778d32bd99\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5f9f3c3d4ef1@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T150000
+DTEND;TZID=Asia/Seoul:20261210T160000
+SUMMARY:[Corporate Day] 현대모비스 · 한화 4Q26 Corporate Day
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=5f9f3c3d4ef1\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69bffcbcebe2@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T160000
+DTEND;TZID=Asia/Seoul:20261210T170000
+SUMMARY:[Corporate Day] 엠엑스로보틱스 · KB 스몰캡 Corporate Day
+  - 엠엑스로보틱스
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=69bffcbcebe2\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adf704535056@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261210T160000
+DTEND;TZID=Asia/Seoul:20261210T170000
+SUMMARY:[Corporate Day] 효성중공업 · 한화 4Q26 Corporate Day
+LOCATION:Zoom
+DESCRIPTION:주관: 한화투자증권\n신청: 당사 법인영업 담당
+ 자에게 문의\n대상: 한화투자증권 고객\n확인 필요: 연도
+  추정\n원문: https://t.me/c/2576230718/175\nIR 일정: https://elijah1
+ 2150-lgtm.github.io/ircalendar/#e=adf704535056\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5b4ed0cef4fa@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261211T150000
+DTEND;TZID=Asia/Seoul:20261211T160000
+SUMMARY:[Corporate Day] 켐트로스 · KB 스몰캡 Corporate Day - 켐트
+ 로스
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=5b4ed0cef4fa\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fc69c724711@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261211T160000
+DTEND;TZID=Asia/Seoul:20261211T170000
+SUMMARY:[Corporate Day] 티씨머티리얼즈 · KB 스몰캡 Corporate Day
+  - 티씨머티리얼즈
+LOCATION:ZOOM
+DESCRIPTION:주관: KB증권\n신청: bit.ly/KB_2H26\n대상: 국내외 주
+ 요 기관투자자\n원문: https://t.me/c/2576230718/156\nIR 일정: htt
+ ps://elijah12150-lgtm.github.io/ircalendar/#e=3fc69c724711\n자동 추출 
+ 일정입니다. 참석 전 원문이나 주관사에 시간·장소를 
+ 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:401cc6dd41bb@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261215T140000
+DTEND;TZID=Asia/Seoul:20261215T150000
+SUMMARY:[그룹 컨콜] 저스템 · SK증권 그룹컨콜 - 저스템
+LOCATION:Zoom
+DESCRIPTION:주관: SK증권\n신청: Zoom 링크 접속 (https://us06web.z
+ oom.us/j/7844599035)\n확인 필요: 연도 추정\n원문: https://t.me/c
+ /2576230718/180\nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/
+ #e=401cc6dd41bb\n자동 추출 일정입니다. 참석 전 원문이나 
+ 주관사에 시간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b50cfbb16768@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261215T140000
+DTEND;TZID=Asia/Seoul:20261215T150000
+SUMMARY:[그룹 컨콜] 케이엔제이 · 대신증권 그룹 컨콜 - 케
+ 이엔제이
+LOCATION:Zoom
+DESCRIPTION:주관: 대신증권\n신청: Zoom 접속링크 (ID 502 508 168
+ 4 / PW 1004)\n확인 필요: 연도 추정\n원문: https://t.me/c/2576230
+ 718/181\nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=b50cf
+ bb16768\n자동 추출 일정입니다. 참석 전 원문이나 주관사
+ 에 시간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1843471259e@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261215T140000
+DTEND;TZID=Asia/Seoul:20261215T150000
+SUMMARY:[그룹 컨콜] 효성중공업 · 효성중공업 그룹 컨퍼런
+ 스 콜
+LOCATION:Zoom
+DESCRIPTION:주관: BNK투자증권\n신청: Zoom 접속 링크 zoom.us/j/9
+ 6158743180 (회의 ID 961 5874 3180)\n원문: https://t.me/c/2576230718/18
+ 2\nIR 일정: https://elijah12150-lgtm.github.io/ircalendar/#e=a1843471259
+ e\n자동 추출 일정입니다. 참석 전 원문이나 주관사에 시
+ 간·장소를 확인하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:773a3fc205ab@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261215T143000
+DTEND;TZID=Asia/Seoul:20261215T153000
+SUMMARY:[그룹 컨콜] 원익QNC · DS투자증권 그룹 IR 원익QNC
+LOCATION:Zoom
+DESCRIPTION:주관: DS투자증권\n신청: Zoom 링크 참가 (https://bit
+ .ly/48MQpX6)\n원문: https://t.me/c/2576230718/183\nIR 일정: https://el
+ ijah12150-lgtm.github.io/ircalendar/#e=773a3fc205ab\n자동 추출 일정
+ 입니다. 참석 전 원문이나 주관사에 시간·장소를 확인
+ 하세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aaa32114e766@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20261215T150000
+DTEND;TZID=Asia/Seoul:20261215T160000
+SUMMARY:[그룹 컨콜] 나노신소재 · 나노신소재 그룹 컨퍼런
+ 스 콜
+LOCATION:Zoom
+DESCRIPTION:주관: BNK투자증권\n신청: Zoom 접속 링크 zoom.us/j/9
+ 6569899647\n원문: https://t.me/c/2576230718/182\nIR 일정: https://elij
+ ah12150-lgtm.github.io/ircalendar/#e=aaa32114e766\n자동 추출 일정입
+ 니다. 참석 전 원문이나 주관사에 시간·장소를 확인하
+ 세요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c2e61e98ec31@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20270111T150000
+DTEND;TZID=Asia/Seoul:20270111T160000
+SUMMARY:[Corporate Day] 큐라클 · 아리스×지엘리서치 공동 콥
+ 데이 - 큐라클(365270)
+LOCATION:여의도호성빌딩 신관 9층
+DESCRIPTION:주관: 아리스 / 지엘리서치\n신청: 구글 폼 신청 
+ (복수 기업 신청 가능\, 확정 여부 및 상세 장소는 개별 
+ 안내)\n대상: 애널리스트\, 펀드매니저\, 기자 등 업계 관
+ 계자\n원문: https://t.me/c/2576230718/184\nIR 일정: https://elijah12
+ 150-lgtm.github.io/ircalendar/#e=c2e61e98ec31\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d62f1807ec6@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20270125T150000
+DTEND;TZID=Asia/Seoul:20270125T160000
+SUMMARY:[Corporate Day] 메쎄이상 · 아리스×지엘리서치 공동 
+ 콥데이 - 메쎄이상(408920)
+LOCATION:여의도호성빌딩 신관 9층
+DESCRIPTION:주관: 아리스 / 지엘리서치\n신청: 구글 폼 신청 
+ (복수 기업 신청 가능\, 확정 여부 및 상세 장소는 개별 
+ 안내)\n대상: 애널리스트\, 펀드매니저\, 기자 등 업계 관
+ 계자\n원문: https://t.me/c/2576230718/184\nIR 일정: https://elijah12
+ 150-lgtm.github.io/ircalendar/#e=7d62f1807ec6\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21496d657638@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20270215T150000
+DTEND;TZID=Asia/Seoul:20270215T160000
+SUMMARY:[Corporate Day] 아이지넷 · 아리스×지엘리서치 공동 
+ 콥데이 - 아이지넷(462980)
+LOCATION:여의도호성빌딩 신관 9층
+DESCRIPTION:주관: 아리스 / 지엘리서치\n신청: 구글 폼 신청 
+ (복수 기업 신청 가능\, 확정 여부 및 상세 장소는 개별 
+ 안내)\n대상: 애널리스트\, 펀드매니저\, 기자 등 업계 관
+ 계자\n원문: https://t.me/c/2576230718/184\nIR 일정: https://elijah12
+ 150-lgtm.github.io/ircalendar/#e=21496d657638\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:41b69b6dc3d8@ir-calendar
+DTSTAMP:20270102T200734Z
+DTSTART;TZID=Asia/Seoul:20270222T150000
+DTEND;TZID=Asia/Seoul:20270222T160000
+SUMMARY:[Corporate Day] 갤럭시아머니트리 · 아리스×지엘리서
+ 치 공동 콥데이 - 갤럭시아머니트리(094480)
+LOCATION:여의도호성빌딩 신관 9층
+DESCRIPTION:주관: 아리스 / 지엘리서치\n신청: 구글 폼 신청 
+ (복수 기업 신청 가능\, 확정 여부 및 상세 장소는 개별 
+ 안내)\n대상: 애널리스트\, 펀드매니저\, 기자 등 업계 관
+ 계자\n원문: https://t.me/c/2576230718/184\nIR 일정: https://elijah12
+ 150-lgtm.github.io/ircalendar/#e=41b69b6dc3d8\n자동 추출 일정입니
+ 다. 참석 전 원문이나 주관사에 시간·장소를 확인하세
+ 요.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
