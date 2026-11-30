@@ -1,0 +1,2890 @@
+{
+ "meta": {
+  "title": "IR 일정",
+  "channels": [
+   "(주)광원 Event"
+  ],
+  "checked_at": "2026-12-05T13:32:57+00:00",
+  "today": "2026-12-05",
+  "public_url": "https://elijah12150-lgtm.github.io/ircalendar/",
+  "collection": {
+   "collected_ok_at": "2026-12-05T13:32:57.322096+00:00",
+   "collecting": true,
+   "collect_error": null,
+   "latest_post_at": "2026-12-04T08:43:00+00:00"
+  },
+  "types": [
+   "NDR",
+   "Corporate Day",
+   "그룹 컨콜",
+   "기업설명회",
+   "세미나",
+   "탐방",
+   "기타"
+  ],
+  "version": 1,
+  "stats": {
+   "units_ok": 55,
+   "units_not_event": 0,
+   "units_failed": 0,
+   "units_pending": 0,
+   "units_older": 100
+  }
+ },
+ "events": [
+  {
+   "id": "1a4d71c4f60c",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "POSCO홀딩스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "501535ad5d4b",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 B",
+   "companies": [
+    "SK오션플랜트"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7e112e4d2bb7",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 A",
+   "companies": [
+    "한화시스템"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12dd0e0d2b61",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 A",
+   "companies": [
+    "아로마티카"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4e3c1dc968c4",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 B",
+   "companies": [
+    "오로스테크놀로지"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "10f056d45ff9",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "저스템"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dbdb13ad0e4b",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 B",
+   "companies": [
+    "대봉엘에스",
+    "피엔케이피부임상연구센타"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d1c67e8969fc",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 A",
+   "companies": [
+    "우림피티에스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3238afaa2db3",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "제일기획"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "33324677c56d",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "DYP"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - DYP",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4dade4520f83",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "코웨이"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "48990219a6da",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "SK"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": "한화투자증권 본사",
+   "format": "offline",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "229c1f6f45f5",
+   "date": "2026-12-07",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": "17:00",
+   "time_note": null,
+   "companies": [
+    "나노"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 나노",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b1023db59eb6",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "스피어"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 스피어",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d1b70241299a",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "이노스페이스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 이노스페이스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a98eca048a2",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "제이브이엠"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 제이브이엠",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "400fbcd6a326",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "지투지바이오"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 지투지바이오",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3ca97cc80a77",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "한라캐스트"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 한라캐스트",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "15373d15d936",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "DB손해보험"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a88a7332d162",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 B",
+   "companies": [
+    "세아제강",
+    "세아제강지주"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "147e2cf322b1",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 A",
+   "companies": [
+    "현대건설"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1a73ad80bc99",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "선익시스템"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 선익시스템",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1de196345894",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "알테오젠"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 알테오젠",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "17c3f2957c98",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "원익홀딩스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 원익홀딩스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d945437ee0e3",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "코나아이"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 코나아이",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2299a452a712",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "휴젤"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 휴젤",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0bd07fc59167",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "KB금융"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e5ca9a30bdc8",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 A",
+   "companies": [
+    "전진건설로봇"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a31bf891ec0f",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 B",
+   "companies": [
+    "파크시스템즈"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f952b7b2594c",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "GC지놈"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - GC지놈",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bd67ebdb3593",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "넥스트바이오메디컬"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 넥스트바이오메디컬",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb3574bd8d7d",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "로보티즈"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 로보티즈",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "003d110c3125",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "이오테크닉스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 이오테크닉스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3824171cdd4e",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "피엔티"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 피엔티",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6fc8f8a0f03d",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 A",
+   "companies": [
+    "성호전자"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "17bba90b8ced",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 B",
+   "companies": [
+    "코스맥스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eacdb6272479",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "LG씨엔에스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "311ea830d5e1",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "덕산하이메탈"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 덕산하이메탈",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42595e0544bf",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "링네트"
+   ],
+   "event_type": "그룹 컨콜",
+   "title": "링네트 Conference CALL",
+   "host": "Y street Company",
+   "location": null,
+   "format": "online",
+   "registration": "게시물 '신청하기' 링크, 신청기간 2026.12.4(금)~12.6(일), 조기마감 가능",
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/177",
+     "posted_at": "2026-12-04T08:43:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "efd710575ca6",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "미코"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 미코",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c1405a155ba",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "클래시스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 클래시스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "72aeb1632930",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "태웅"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 태웅",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64a599733e5a",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "티엘비"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 티엘비",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d953d6b2392a",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "KH바텍"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - KH바텍",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "834d14fa11eb",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "강원랜드"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7f8a9f92d165",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "네오셈"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 네오셈",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ce470ea20bb",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "셀트리온제약"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 셀트리온제약",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ac2cb711605a",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "씨젠"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 씨젠",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7bf9f455de91",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "엘앤씨바이오"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 엘앤씨바이오",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cad176217ebe",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "피엔케이피부임상연구센터"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 피엔케이피부임상연구센터",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c58da61028cb",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": "17:00",
+   "time_note": null,
+   "companies": [
+    "GC메디아이"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - GC메디아이",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6fb2f255e35",
+   "date": "2026-12-08",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "세아베스틸지주"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "74fe29f4e3c6",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "대양전기공업"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 대양전기공업",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "540f7a1aefb0",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "에스비비테크"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 에스비비테크",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e01406b5f8d2",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "올릭스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 올릭스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0935a65479be",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "케이엔제이"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 케이엔제이",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": true,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bee21db6c698",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:00",
+   "end_time": "10:00",
+   "time_note": null,
+   "companies": [
+    "티앤엘"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 티앤엘",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": true,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42e08b1d55a7",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "GS건설"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64f9aa4fdae7",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 B",
+   "companies": [
+    "LG씨엔에스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8b26816015ab",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 A",
+   "companies": [
+    "현대제철"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e41870a0ac9d",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "ISC"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - ISC",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c61f0f860273",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "NHN KCP"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - NHN KCP",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b01740eb63c2",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "네패스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 네패스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "722ae9063f7f",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "바이오다인"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 바이오다인",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "248996885c51",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:00",
+   "end_time": "11:00",
+   "time_note": null,
+   "companies": [
+    "온코닉테라퓨틱스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 온코닉테라퓨틱스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6fd654454409",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "NHN"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "48c2296399ac",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 B",
+   "companies": [
+    "포스코퓨처엠"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a850dc090f84",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 A",
+   "companies": [
+    "현대오토에버"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "be3f0670a840",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "다원넥스뷰"
+   ],
+   "event_type": "Corporate Day",
+   "title": "다원넥스뷰 Corporate Day (프로브카드 밸류체인 Corporate Day 2탄)",
+   "host": "메리츠증권",
+   "location": "Two IFC 303호",
+   "format": "offline",
+   "registration": "메리츠증권 법인영업부를 통해 연락",
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/172",
+     "posted_at": "2026-11-30T02:24:04+00:00"
+    },
+    {
+     "link": "https://t.me/c/2576230718/167",
+     "posted_at": "2026-11-18T04:24:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "30308672d4bf",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "리브스메드"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 리브스메드",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ed6f3c70bcc",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "씨엠티엑스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 씨엠티엑스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12f67e2a006f",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "에스피지"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 에스피지",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "726c21fb91a4",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "에임드바이오"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 에임드바이오",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "beb0af71df99",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:00",
+   "end_time": "14:00",
+   "time_note": null,
+   "companies": [
+    "테스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 테스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2cd3c57450aa",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 A",
+   "companies": [
+    "CJ ENM"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3af6dc72a980",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 B",
+   "companies": [
+    "클래시스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "45f7f3d60565",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "HK이노엔"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - HK이노엔",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b5eca148f354",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "갤럭시아머니트리"
+   ],
+   "event_type": "그룹 컨콜",
+   "title": "갤럭시아머니트리 Conference CALL",
+   "host": null,
+   "location": null,
+   "format": "online",
+   "registration": "게시글의 '신청하기' 링크, 신청기간 2026.12.4(금)~12.6(일), 조기마감 가능",
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/178",
+     "posted_at": "2026-12-04T08:43:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb3bd55916b4",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "고영"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 고영",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7b8eb46da621",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "도우인시스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 도우인시스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a271031ebb77",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "에스티팜"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 에스티팜",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ce9c9e3b60cd",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": "15:00",
+   "time_note": null,
+   "companies": [
+    "큐렉소"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 큐렉소",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "51c44f45f46d",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "현대백화점"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "51407cafe834",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "AP시스템"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - AP시스템",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e09164dde940",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "SFA"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - SFA",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dace283033ea",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "대봉엘에스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 대봉엘에스",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e59245ee466e",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "삼성E&A"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d7ee1adbbfef",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "아이센스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 아이센스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b010a7911c7f",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "월덱스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 월덱스",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "89bbe46eede2",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "인바디"
+   ],
+   "event_type": "Corporate Day",
+   "title": "제2회 IBK금융그룹 KOSDAQ 붐업 데이 - 인바디",
+   "host": "IBK투자증권",
+   "location": "여의도 금융투자교육원 (7F, 9F)",
+   "format": "offline",
+   "registration": null,
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/168",
+     "posted_at": "2026-11-18T08:54:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9714772fe734",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": "17:00",
+   "time_note": null,
+   "companies": [
+    "바이오비쥬"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 바이오비쥬",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9fa78cf5e415",
+   "date": "2026-12-09",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "삼양식품"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e59e651d0f1b",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 B",
+   "companies": [
+    "고영"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "211f0798a99d",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "롯데지주"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbcdc94cc601",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "09:30",
+   "end_time": null,
+   "time_note": "1부 A",
+   "companies": [
+    "한컴"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "41c1a0a7702c",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 A",
+   "companies": [
+    "SK텔레콤"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "be9e87e90d71",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "로보티즈"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d5c78f6c6ab8",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "10:30",
+   "end_time": null,
+   "time_note": "2부 B",
+   "companies": [
+    "현대위아"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d76c218f3578",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 A",
+   "companies": [
+    "금양그린파워"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1dbd8fcda3e2",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "13:30",
+   "end_time": null,
+   "time_note": "3부 B",
+   "companies": [
+    "루닛"
+   ],
+   "event_type": "Corporate Day",
+   "title": "유진 온라인 Corporate Day",
+   "host": "유진투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "유진투자증권 법인영업팀 또는 리서치센터 문의(사전 예약)",
+   "audience": "투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/173",
+     "posted_at": "2026-12-01T00:11:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c0e38bb3d54f",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "SK오션플랜트"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f38d56fa931c",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "14:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "한국자산신탁"
+   ],
+   "event_type": "그룹 컨콜",
+   "title": "한국자산신탁 Conference CALL",
+   "host": null,
+   "location": null,
+   "format": "online",
+   "registration": "게시물의 '신청하기' 링크 (신청기간 2026.12.4~12.6, 조기마감 가능)",
+   "audience": null,
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/179",
+     "posted_at": "2026-12-04T08:43:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "05778d32bd99",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "엠엑스온"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 엠엑스온",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5f9f3c3d4ef1",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "현대모비스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": null,
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "69bffcbcebe2",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": "17:00",
+   "time_note": null,
+   "companies": [
+    "엠엑스로보틱스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 엠엑스로보틱스",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "adf704535056",
+   "date": "2026-12-10",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": null,
+   "time_note": null,
+   "companies": [
+    "효성중공업"
+   ],
+   "event_type": "Corporate Day",
+   "title": "한화 4Q26 Corporate Day",
+   "host": "한화투자증권",
+   "location": "Zoom",
+   "format": "online",
+   "registration": "당사 법인영업 담당자에게 문의",
+   "audience": "한화투자증권 고객",
+   "watchlist": false,
+   "flags": [
+    "연도 추정"
+   ],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/175",
+     "posted_at": "2026-12-01T00:50:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5b4ed0cef4fa",
+   "date": "2026-12-11",
+   "end_date": null,
+   "start_time": "15:00",
+   "end_time": "16:00",
+   "time_note": null,
+   "companies": [
+    "켐트로스"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 켐트로스",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3fc69c724711",
+   "date": "2026-12-11",
+   "end_date": null,
+   "start_time": "16:00",
+   "end_time": "17:00",
+   "time_note": null,
+   "companies": [
+    "티씨머티리얼즈"
+   ],
+   "event_type": "Corporate Day",
+   "title": "KB 스몰캡 Corporate Day - 티씨머티리얼즈",
+   "host": "KB증권",
+   "location": "ZOOM",
+   "format": "online",
+   "registration": "bit.ly/KB_2H26",
+   "audience": "국내외 주요 기관투자자",
+   "watchlist": false,
+   "flags": [],
+   "sources": [
+    {
+     "link": "https://t.me/c/2576230718/156",
+     "posted_at": "2026-10-26T03:26:12+00:00"
+    }
+   ]
+  }
+ ]
+}
